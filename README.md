@@ -31,6 +31,8 @@ flowchart TD
 
 ## Repository Contents
 
+- [`examples/model_router.py`](examples/model_router.py) — Zero-dependency Python multi-model fallback router with SQLite latency & token telemetry
+- [`docs/LESSONS-FROM-9-AGENTS.md`](docs/LESSONS-FROM-9-AGENTS.md) — Production case study: why 9 parallel agents caused 30–50% rework and how 1 orchestrator + deterministic scripts fixed it
 - [`patterns/multi-model-fallback.yaml`](patterns/multi-model-fallback.yaml) — Cross-provider LLM routing & budget-control template
 - [`patterns/autonomy-guardrails.md`](patterns/autonomy-guardrails.md) — L0–L4 human-in-the-loop approval framework for business AI agents
 
