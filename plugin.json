@@ -1,0 +1,21 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "ai-agent-ops-patterns",
+  "version": "1.0.0",
+  "description": "Battle-tested Agent Skills for L0-L4 autonomy guardrails, multi-model fallback routing, and deterministic script-first AI operations.",
+  "author": {
+    "name": "Ahmad Sulaeman",
+    "url": "https://github.com/soolaeman"
+  },
+  "homepage": "https://github.com/soolaeman/ai-agent-ops-patterns",
+  "repository": "https://github.com/soolaeman/ai-agent-ops-patterns",
+  "license": "MIT",
+  "keywords": [
+    "ai-agents",
+    "guardrails",
+    "llm-routing",
+    "ai-ops",
+    "workflow-automation",
+    "agent-skills"
+  ]
+}

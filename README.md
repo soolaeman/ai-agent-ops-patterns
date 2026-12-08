@@ -1,6 +1,22 @@
 # AI Agent Ops & Workflow Patterns (Sanitized)
 
-> **Sanitized operational patterns** learned from running 24/7 AI assistants across e-commerce and community operations—focused on cost control, reliability, multi-model fallback, and human-in-the-loop safety.
+> **Sanitized operational patterns & installable Agent Skills** learned from running 24/7 AI assistants across e-commerce and community operations—focused on cost control, reliability, multi-model fallback, and human-in-the-loop safety.
+
+## Install as Agent Skills (1-Line CLI)
+
+**Claude Code, Cursor, Codex & other Agent Skills hosts:**
+```bash
+npx skills add https://github.com/soolaeman/ai-agent-ops-patterns
+```
+
+**Antigravity CLI:**
+```bash
+agy plugin install https://github.com/soolaeman/ai-agent-ops-patterns
+```
+
+Includes 2 ready-to-use skills:
+- `skills/ai-ops-guardrails` — L0–L4 autonomy policy & mandatory rollback drafts before production writes
+- `skills/multi-model-routing` — Script-first ops ("Code = Muscle, Model = Voice") & cross-provider fallback routing
 
 ## Core Lesson: "Code = Muscle, Model = Voice"
 
