@@ -1,0 +1,30 @@
+# Sanitized Multi-Model Routing & Cost-Control Template
+routing:
+  default_tier: fast_low_cost
+  retry_on_status: [429, 502, 503, 504]
+  max_retries_per_provider: 2
+
+tiers:
+  fast_low_cost:
+    use_cases:
+      - daily_briefing_formatting
+      - structured_json_extraction
+      - routine_status_summaries
+    primary: provider_a/fast-flash-model
+    fallbacks:
+      - provider_b/low-cost-flash-model
+      - provider_c/open-weight-instruct
+
+  reasoning_heavy:
+    use_cases:
+      - architecture_review
+      - multi_step_debugging
+      - complex_proposal_analysis
+    primary: provider_a/frontier-reasoning-model
+    fallbacks:
+      - provider_b/strong-general-model
+
+telemetry:
+  log_model_latency_ms: true
+  log_token_usage_per_job: true
+  alert_on_daily_budget_pct: 80
